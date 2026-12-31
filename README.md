@@ -8,9 +8,22 @@
 
 I build practical systems where marketing, product data, operations, and software meet. My background spans ecommerce leadership, digital marketing, React/React Native development, retail operations, and hands-on use of AI to make product information easier to discover, understand, and act on.
 
-Based in Dallas–Fort Worth. Open to AI implementation, ecommerce, product operations, SEO/AEO, digital marketing, and technical program roles.
+Based in Dallas–Fort Worth. Available for select, limited-scope evening Shopify and ecommerce support contracts, alongside my ongoing professional work.
 
 [LinkedIn](https://www.linkedin.com/in/john-marruffo-md-67196334) · [Email](mailto:drjohn8280@gmail.com) · [Portfolio repositories](https://github.com/john8280?tab=repositories)
+
+## Shopify & ecommerce support
+
+I help independent merchants maintain and improve existing Shopify storefronts without adding a full-time hire. My approach combines hands-on implementation with ecommerce operations and measurable priorities.
+
+- Theme updates, storefront quality checks, mobile UX, and conversion troubleshooting
+- Product catalog organization, collections, merchandising, and technical SEO/AEO
+- Email automation, analytics and reporting, app evaluation, and workflow improvements
+- Scoped B2B and wholesale workflow assessments
+
+Available for scheduled, remote, month-to-month support. Major rebuilds, custom integrations, and paid-media management are scoped separately.
+
+[Discuss a Shopify support project](mailto:drjohn8280@gmail.com)
 
 ## Featured work
 
